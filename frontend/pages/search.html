@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Search demonstration railway journeys on RailBD.">
+
+    <title>Search Trains - RailBD</title>
+
+</head>
+
+<body>
+    <!-- Accessibility skip link -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- Website header -->
+
+    <header id="site-header">
+
+        <h1>RailBD</h1>
+
+        <p>Your journey starts here.</p>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+
+            <a href="../index.html">Home</a>
+
+            <a href="./search.html" aria-current="page">Search Trains</a>
+
+            <a href="./schedule.html">Train Schedule</a>
+
+            <a href="./about.html">About Us</a>
+
+            <a href="./contact.html">Contact Us</a>
+
+            <a href="./login.html">Login</a>
+
+            <a href="./register.html">Register</a>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Main content -->
+
+    <main id="main-content">
+
+        <!-- Page introduction -->
+
+        <section id="introduction">
+
+            <h2>Search Railway Tickets</h2>
+
+            <p>
+                Select your departure station,
+                destination, journey date and
+                preferred seat class.
+            </p>
+
+            <p>
+                Fields marked with * are required.
+            </p>
+
+        </section>
+
+        <!-- Train search section -->
+
+        <section id="train-search">
+
+            <h2>Find Your Train</h2>
+
+            <form id="train-search-form" action="./schedule.html" method="get">
+
+                <fieldset>
+
+                    <legend>Journey Information</legend>
+
+                    <!-- Departure station -->
+
+                    <div class="form-group">
+
+                        <label for="from">
+                            From Station *
+                        </label>
+
+                        <select id="from" name="from" required>
+
+                            <option value="" selected disabled>
+                                Select departure station
+                            </option>
+
+                            <optgroup label="Khulna Division">
+
+                                <option value="KHL">
+                                    Khulna
+                                </option>
+
+                                <option value="JSR">
+                                    Jashore
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Dhaka Division">
+
+                                <option value="DHK">
+                                    Dhaka
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Rajshahi Division">
+
+                                <option value="RJH">
+                                    Rajshahi
+                                </option>
+
+                                <option value="ISD">
+                                    Ishwardi
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Destination station -->
+
+                    <div class="form-group">
+
+                        <label for="to">
+                            To Station *
+                        </label>
+
+                        <select id="to" name="to" required>
+
+                            <option value="" selected disabled>
+                                Select destination station
+                            </option>
+
+                            <optgroup label="Khulna Division">
+
+                                <option value="KHL">
+                                    Khulna
+                                </option>
+
+                                <option value="JSR">
+                                    Jashore
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Dhaka Division">
+
+                                <option value="DHK">
+                                    Dhaka
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Rajshahi Division">
+
+                                <option value="RJH">
+                                    Rajshahi
+                                </option>
+
+                                <option value="ISD">
+                                    Ishwardi
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Journey date -->
+
+                    <div class="form-group">
+
+                        <label for="journey-date">
+                            Journey Date *
+                        </label>
+
+                        <input type="date" id="journey-date" name="date" required>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Seat class -->
+
+                    <div class="form-group">
+
+                        <label for="seat-class">
+                            Seat Class
+                        </label>
+
+                        <select id="seat-class" name="seatClass">
+
+                            <option value="">
+                                Any Class
+                            </option>
+
+                            <option value="SHOVAN_CHAIR">
+                                SHOVAN CHAIR
+                            </option>
+
+                            <option value="SNIGDHA">
+                                SNIGDHA
+                            </option>
+
+                            <option value="AC_SEAT">
+                                AC SEAT
+                            </option>
+
+                            <option value="FIRST_SEAT">
+                                FIRST SEAT
+                            </option>
+
+                            <option value="AC_BERTH">
+                                AC BERTH
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Form actions -->
+
+                    <div class="form-actions">
+
+                        <button type="submit">
+                            Search Trains
+                        </button>
+
+                        <button type="reset">
+                            Reset Form
+                        </button>
+
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+            <p>
+                <small>
+                    This form demonstrates HTML GET submission.
+                    The schedule page currently displays
+                    static demonstration data.
+                </small>
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Search instructions -->
+
+        <section id="search-instructions">
+
+            <h2>How to Search</h2>
+
+            <ol>
+
+                <li>Select your departure station.</li>
+
+                <li>Select your destination station.</li>
+
+                <li>Choose your journey date.</li>
+
+                <li>Select your preferred seat class.</li>
+
+                <li>Click Search Trains.</li>
+
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- Important notice -->
+
+        <aside id="project-notice">
+
+            <h2>Important Notice</h2>
+
+            <p>
+                RailBD is an independent educational project.
+            </p>
+
+            <p>
+                All station identifiers, schedules and
+                fares are demonstration data.
+                Actual railway booking is unavailable.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Website footer -->
+
+    <footer id="site-footer">
+
+        <p>&copy; 2026 RailBD Project.</p>
+
+        <p>Independent Educational Project.</p>
+
+        <a href="../index.html">Back to Home</a>
+
+    </footer>
+
+</body>
+
+</html>

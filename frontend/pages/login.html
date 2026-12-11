@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sign in to your RailBD demonstration account.">
+
+    <title>Login - RailBD</title>
+
+</head>
+
+<body>
+    <!-- Accessibility skip link -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- Website header -->
+
+    <header id="site-header">
+
+        <h1>RailBD</h1>
+
+        <p>Your journey starts here.</p>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+
+            <a href="../index.html">Home</a>
+
+            <a href="./search.html">Search Trains</a>
+
+            <a href="./schedule.html">Train Schedule</a>
+
+            <a href="./about.html">About Us</a>
+
+            <a href="./contact.html">Contact Us</a>
+
+            <a href="./login.html" aria-current="page">Login</a>
+
+            <a href="./register.html">Register</a>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Main content -->
+
+    <main id="main-content">
+
+        <!-- Login introduction -->
+
+        <section id="login-introduction">
+
+            <h2>Welcome Back</h2>
+
+            <p>
+                Sign in to your RailBD account.
+            </p>
+
+            <p>
+                Access your bookings, manage your tickets
+                and explore railway journeys.
+            </p>
+
+        </section>
+
+        <!-- Login form section -->
+
+        <section id="login-section">
+
+            <h2>Account Login</h2>
+
+            <p>
+                Fields marked with * are required.
+            </p>
+
+            <form id="login-form" method="post" aria-describedby="login-notice">
+
+                <fieldset>
+
+                    <legend>Account Credentials</legend>
+
+                    <!-- Email address -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address *
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="demo@example.com"
+                            autocomplete="username" maxlength="254" required>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password *
+                        </label>
+
+                        <input type="password" id="password" name="password" placeholder="Enter your password"
+                            autocomplete="current-password" required>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Form actions -->
+
+                    <div class="form-actions">
+
+                        <button type="submit" disabled>
+                            Sign In
+                        </button>
+
+                        <button type="reset">
+                            Reset Form
+                        </button>
+
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+            <p id="login-notice">
+
+                <small>
+                    Authentication is not connected yet.
+                    Use demonstration credentials only.
+                    Do not enter your real password.
+                </small>
+
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Account registration -->
+
+        <section id="registration-information">
+
+            <h2>New to RailBD?</h2>
+
+            <p>
+                Create an account to access the planned
+                passenger booking features.
+            </p>
+
+            <p>
+                Registration will be available in
+                a future development stage.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Account benefits -->
+
+        <section id="account-benefits">
+
+            <h2>Account Benefits</h2>
+
+            <ul>
+
+                <li>Search railway journeys.</li>
+
+                <li>Reserve available seats.</li>
+
+                <li>Manage booking history.</li>
+
+                <li>Download demonstration tickets.</li>
+
+                <li>Request eligible cancellations.</li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- Security notice -->
+
+        <aside id="security-notice">
+
+            <h2>Security Notice</h2>
+
+            <p>
+                Never share your account password
+                with unauthorized persons.
+            </p>
+
+            <p>
+                RailBD is currently an independent
+                educational demonstration project.
+            </p>
+
+            <p>
+                Actual authentication, payment and
+                railway booking are unavailable.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Website footer -->
+
+    <footer id="site-footer">
+
+        <p>&copy; 2026 RailBD Project.</p>
+
+        <p>Independent Educational Project.</p>
+
+        <a href="../index.html">
+            Back to Home
+        </a>
+
+        <p>
+
+            <a href="#site-header">
+                Back to Top
+            </a>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

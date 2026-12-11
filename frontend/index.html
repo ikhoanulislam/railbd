@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="RailBD is an independent educational railway ticket booking application for Bangladesh.">
+
+    <title>RailBD - Railway Ticket Booking</title>
+
+</head>
+
+<body>
+
+    <!-- Accessibility skip link -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- Website header -->
+
+    <header id="site-header">
+
+        <h1>RailBD</h1>
+
+        <p>Your journey starts here.</p>
+
+        <!-- Global navigation -->
+
+        <nav id="main-navigation" aria-label="Main navigation">
+
+            <a href="./index.html" aria-current="page">
+                Home
+            </a>
+
+            <a href="./pages/search.html">
+                Search Trains
+            </a>
+
+            <a href="./pages/schedule.html">
+                Train Schedule
+            </a>
+
+            <a href="./pages/about.html">
+                About Us
+            </a>
+
+            <a href="./pages/contact.html">
+                Contact Us
+            </a>
+
+            <a href="./pages/login.html">
+                Login
+            </a>
+
+            <a href="./pages/register.html">
+                Register
+            </a>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Main content -->
+
+    <main id="main-content">
+
+        <!-- Hero section -->
+
+        <section id="hero">
+
+            <h2>Welcome to RailBD</h2>
+
+            <p>
+                Your <strong>journey</strong> starts here.
+            </p>
+
+            <p>
+                Search trains and explore your preferred
+                railway journeys across Bangladesh.
+            </p>
+
+            <figure>
+
+                <img src="./assets/images/train.svg"
+                    alt="Green and red passenger train travelling through a green landscape" width="600" height="300">
+
+                <figcaption>
+                    Explore Bangladesh with RailBD.
+                </figcaption>
+
+            </figure>
+
+            <a href="#train-search">
+                Search Railway Tickets
+            </a>
+
+            <a href="#available-trains">
+                Explore Available Trains
+            </a>
+
+        </section>
+
+        <hr>
+
+        <!-- Train search section -->
+
+        <section id="train-search">
+
+            <h2>Search Railway Tickets</h2>
+
+            <p>
+                Select your departure station,
+                destination and journey date.
+            </p>
+
+            <p>
+                Fields marked with * are required.
+            </p>
+
+            <form id="train-search-form" action="./pages/schedule.html" method="get" aria-describedby="search-notice">
+
+                <fieldset>
+
+                    <legend>Journey Information</legend>
+
+                    <!-- Departure station -->
+
+                    <div class="form-group">
+
+                        <label for="from">
+                            From Station *
+                        </label>
+
+                        <select id="from" name="from" required>
+
+                            <option value="" selected disabled>
+                                Select departure station
+                            </option>
+
+                            <optgroup label="Khulna Division">
+
+                                <option value="KHL">
+                                    Khulna
+                                </option>
+
+                                <option value="JSR">
+                                    Jashore
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Dhaka Division">
+
+                                <option value="DHK">
+                                    Dhaka
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Rajshahi Division">
+
+                                <option value="RJH">
+                                    Rajshahi
+                                </option>
+
+                                <option value="ISD">
+                                    Ishwardi
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Destination station -->
+
+                    <div class="form-group">
+
+                        <label for="to">
+                            To Station *
+                        </label>
+
+                        <select id="to" name="to" required>
+
+                            <option value="" selected disabled>
+                                Select destination station
+                            </option>
+
+                            <optgroup label="Khulna Division">
+
+                                <option value="KHL">
+                                    Khulna
+                                </option>
+
+                                <option value="JSR">
+                                    Jashore
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Dhaka Division">
+
+                                <option value="DHK">
+                                    Dhaka
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Rajshahi Division">
+
+                                <option value="RJH">
+                                    Rajshahi
+                                </option>
+
+                                <option value="ISD">
+                                    Ishwardi
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Journey date -->
+
+                    <div class="form-group">
+
+                        <label for="journey-date">
+                            Journey Date *
+                        </label>
+
+                        <input type="date" id="journey-date" name="date" required>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Seat class -->
+
+                    <div class="form-group">
+
+                        <label for="seat-class">
+                            Seat Class
+                        </label>
+
+                        <select id="seat-class" name="seatClass">
+
+                            <option value="">
+                                Any Class
+                            </option>
+
+                            <option value="SHOVAN_CHAIR">
+                                SHOVAN CHAIR
+                            </option>
+
+                            <option value="SNIGDHA">
+                                SNIGDHA
+                            </option>
+
+                            <option value="AC_SEAT">
+                                AC SEAT
+                            </option>
+
+                            <option value="FIRST_SEAT">
+                                FIRST SEAT
+                            </option>
+
+                            <option value="AC_BERTH">
+                                AC BERTH
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Form actions -->
+
+                    <div class="form-actions">
+
+                        <button type="submit">
+                            Search Trains
+                        </button>
+
+                        <button type="reset">
+                            Reset Form
+                        </button>
+
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+            <p id="search-notice">
+
+                <small>
+                    This form demonstrates HTML GET submission.
+                    Search parameters are transferred to
+                    the schedule page, which currently
+                    displays static demonstration data.
+                </small>
+
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Featured trains -->
+
+        <section id="available-trains">
+
+            <h2>Explore Trains</h2>
+
+            <p>
+                Explore our demonstration railway journeys.
+            </p>
+
+            <article id="train-1" class="train-card">
+
+                <h3>Chitra Express</h3>
+
+                <p>Route: Khulna to Dhaka</p>
+
+                <p>Class: SNIGDHA</p>
+
+                <p>
+                    Fare: <strong>BDT 850</strong>
+                </p>
+
+                <button type="button" disabled>
+                    View Details
+                </button>
+
+            </article>
+
+            <hr>
+
+            <article id="train-2" class="train-card">
+
+                <h3>Sundarban Express</h3>
+
+                <p>Route: Khulna to Dhaka</p>
+
+                <p>Class: SHOVAN CHAIR</p>
+
+                <p>
+                    Fare: <strong>BDT 550</strong>
+                </p>
+
+                <button type="button" disabled>
+                    View Details
+                </button>
+
+            </article>
+
+            <p>
+
+                <a href="./pages/schedule.html">
+                    View All Train Schedules
+                </a>
+
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Booking instructions -->
+
+        <section id="how-it-works">
+
+            <h2>How It Works</h2>
+
+            <p>
+                Our planned railway booking process
+                consists of the following steps.
+            </p>
+
+            <ol>
+
+                <li>
+
+                    <strong>Search Trains</strong>
+
+                    <p>
+                        Select your departure station,
+                        destination and journey date.
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>Select Your Seat</strong>
+
+                    <p>
+                        Choose your preferred train,
+                        coach and available seat.
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>Complete Payment</strong>
+
+                    <p>
+                        Complete a demonstration payment
+                        using a supported sandbox gateway.
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>Download Your Ticket</strong>
+
+                    <p>
+                        Access your demonstration
+                        electronic ticket.
+                    </p>
+
+                </li>
+
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- About section -->
+
+        <section id="about">
+
+            <h2>About RailBD</h2>
+
+            <p>
+                RailBD is an independent educational
+                railway ticket booking project.
+            </p>
+
+            <p>
+                <em>
+                    Designed for learning professional
+                    full-stack web development.
+                </em>
+            </p>
+
+            <a href="./pages/about.html">
+                Learn More About RailBD
+            </a>
+
+        </section>
+
+        <hr>
+
+        <!-- Customer support section -->
+
+        <section id="customer-support">
+
+            <h2>Need Help?</h2>
+
+            <p>
+                Explore our demonstration customer support
+                resources and frequently asked questions.
+            </p>
+
+            <a href="./pages/contact.html">
+                Visit Support Page
+            </a>
+
+        </section>
+
+        <hr>
+
+        <!-- Important project notice -->
+
+        <aside id="project-notice">
+
+            <h2>Important Notice</h2>
+
+            <p>
+                All displayed fares, train schedules,
+                station identifiers and other booking
+                information are demonstration values.
+            </p>
+
+            <p>
+                RailBD is not affiliated with Bangladesh
+                Railway and does not provide actual
+                railway tickets.
+            </p>
+
+            <p>
+                Do not enter sensitive personal
+                or financial information.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Website footer -->
+
+    <footer id="site-footer">
+
+        <section id="footer-information">
+
+            <h2>RailBD</h2>
+
+            <p>
+                Your journey starts here.
+            </p>
+
+            <p>
+                Independent Educational Project.
+            </p>
+
+        </section>
+
+        <!-- Footer navigation -->
+
+        <nav aria-label="Footer navigation">
+
+            <h2>Quick Links</h2>
+
+            <ul>
+
+                <li>
+                    <a href="./index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="./pages/search.html">
+                        Search Trains
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/schedule.html">
+                        Train Schedule
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/about.html">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/contact.html">
+                        Contact Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/login.html">
+                        Login
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./pages/register.html">
+                        Register
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <section id="footer-project">
+
+            <h2>Project Information</h2>
+
+            <p>
+
+                <a href="https://github.com/ikhoanulislam/railbd" target="_blank" rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
+
+            </p>
+
+            <p>&copy; 2026 RailBD Project.</p>
+
+            <p>
+
+                <a href="#site-header">
+                    Back to Top
+                </a>
+
+            </p>
+
+        </section>
+
+    </footer>
+
+</body>
+
+</html>

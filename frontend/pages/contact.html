@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore demonstration customer support and contact information for RailBD.">
+
+    <title>Contact Us - RailBD</title>
+
+</head>
+
+<body>
+    <!-- Accessibility skip link -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- Website header -->
+
+    <header id="site-header">
+
+        <h1>RailBD</h1>
+
+        <p>Your journey starts here.</p>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+
+            <a href="../index.html">Home</a>
+
+            <a href="./search.html">Search Trains</a>
+
+            <a href="./schedule.html">Train Schedule</a>
+
+            <a href="./about.html">About Us</a>
+
+            <a href="./contact.html" aria-current="page">Contact Us</a>
+
+            <a href="./login.html">Login</a>
+
+            <a href="./register.html">Register</a>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Main content -->
+
+    <main id="main-content">
+
+        <!-- Page introduction -->
+
+        <section id="contact-introduction">
+
+            <h2>How Can We Help You?</h2>
+
+            <p>
+                Welcome to the RailBD demonstration
+                customer support page.
+            </p>
+
+            <p>
+                Explore support categories, frequently
+                asked questions and project information.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Support categories -->
+
+        <section id="support-categories">
+
+            <h2>Support Categories</h2>
+
+            <article class="support-card">
+
+                <h3>Booking Support</h3>
+
+                <p>
+                    Assistance with demonstration train
+                    searches and seat reservations.
+                </p>
+
+            </article>
+
+            <article class="support-card">
+
+                <h3>Payment Support</h3>
+
+                <p>
+                    Information about demonstration
+                    payments and transaction issues.
+                </p>
+
+            </article>
+
+            <article class="support-card">
+
+                <h3>Cancellation and Refunds</h3>
+
+                <p>
+                    Information about planned ticket
+                    cancellation and refund features.
+                </p>
+
+            </article>
+
+            <article class="support-card">
+
+                <h3>Technical Support</h3>
+
+                <p>
+                    Report demonstration website problems
+                    and technical issues.
+                </p>
+
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- Contact form -->
+
+        <section id="contact-section">
+
+            <h2>Send Us a Message</h2>
+
+            <p>
+                Fields marked with * are required.
+            </p>
+
+            <form id="contact-form" method="post" aria-describedby="contact-notice">
+
+                <!-- Personal information -->
+
+                <fieldset>
+
+                    <legend>Contact Information</legend>
+
+                    <div class="form-group">
+
+                        <label for="full-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text" id="full-name" name="name" autocomplete="name" placeholder="Enter your name"
+                            minlength="2" maxlength="100" required>
+
+                    </div>
+
+                    <br>
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address *
+                        </label>
+
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="demo@example.com"
+                            maxlength="254" required>
+
+                    </div>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Message information -->
+
+                <fieldset>
+
+                    <legend>Message Information</legend>
+
+                    <div class="form-group">
+
+                        <label for="category">
+                            Support Category *
+                        </label>
+
+                        <select id="category" name="category" required>
+
+                            <option value="" selected disabled>
+                                Select a category
+                            </option>
+
+                            <option value="BOOKING">
+                                Booking Support
+                            </option>
+
+                            <option value="PAYMENT">
+                                Payment Support
+                            </option>
+
+                            <option value="CANCELLATION">
+                                Cancellation and Refunds
+                            </option>
+
+                            <option value="TECHNICAL">
+                                Technical Support
+                            </option>
+
+                            <option value="OTHER">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Subject with suggestions -->
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject *
+                        </label>
+
+                        <input type="text" id="subject" name="subject" list="subject-suggestions"
+                            placeholder="Enter message subject" minlength="3" maxlength="150" required>
+
+                        <datalist id="subject-suggestions">
+
+                            <option value="Booking Issue">
+
+                            <option value="Payment Issue">
+
+                            <option value="Ticket Cancellation">
+
+                            <option value="Refund Request">
+
+                            <option value="Account Problem">
+
+                            <option value="Technical Issue">
+
+                            <option value="General Feedback">
+
+                        </datalist>
+
+                    </div>
+
+                    <br>
+
+                    <!-- Multiline message -->
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Your Message *
+                        </label>
+
+                        <p id="message-hint">
+
+                            <small>
+                                Enter between 10 and 1000 characters.
+                                Do not include passwords or sensitive
+                                payment information.
+                            </small>
+
+                        </p>
+
+                        <textarea id="message" name="message" rows="6" cols="40" minlength="10" maxlength="1000"
+                            placeholder="Describe your issue..." aria-describedby="message-hint" required></textarea>
+
+                    </div>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Form actions -->
+
+                <div class="form-actions">
+
+                    <button type="submit" disabled>
+                        Send Message
+                    </button>
+
+                    <button type="reset">
+                        Reset Form
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="contact-notice">
+
+                <small>
+                    This contact form is for demonstration
+                    purposes only. Message submission is
+                    not connected to a backend service.
+                </small>
+
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Frequently asked questions -->
+
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+
+                <summary>
+                    What is RailBD?
+                </summary>
+
+                <p>
+                    RailBD is an independent educational
+                    railway ticket booking project.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Can I purchase actual railway tickets?
+                </summary>
+
+                <p>
+                    No. All bookings and railway schedules
+                    are intended for demonstration purposes.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Can I make real payments?
+                </summary>
+
+                <p>
+                    No. Planned payment integrations will
+                    use sandbox or test environments.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Is RailBD affiliated with Bangladesh Railway?
+                </summary>
+
+                <p>
+                    No. RailBD is an independent educational
+                    software engineering project.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Where can I find the project source code?
+                </summary>
+
+                <p>
+
+                    Visit the
+
+                    <a href="https://github.com/ikhoanulislam/railbd" target="_blank" rel="noopener noreferrer">
+                        RailBD GitHub Repository
+                    </a>
+
+                    if you have repository access.
+
+                </p>
+
+            </details>
+
+        </section>
+
+        <hr>
+
+        <!-- Project contact information -->
+
+        <section id="contact-information">
+
+            <h2>Project Contact Information</h2>
+
+            <address>
+
+                RailBD Project<br>
+
+                Independent Educational Project<br>
+
+                Bangladesh<br>
+
+                <a href="https://github.com/ikhoanulislam/railbd" target="_blank" rel="noopener noreferrer">
+                    Project Repository
+                </a>
+
+            </address>
+
+            <p>
+                RailBD does not currently operate an
+                official customer support office or hotline.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Important notice -->
+
+        <aside id="project-notice">
+
+            <h2>Important Notice</h2>
+
+            <p>
+                Do not submit real passwords, financial
+                information or sensitive personal data
+                through this demonstration website.
+            </p>
+
+            <p>
+                RailBD is not affiliated with Bangladesh
+                Railway and does not provide actual
+                railway booking services.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Website footer -->
+
+    <footer id="site-footer">
+
+        <p>&copy; 2026 RailBD Project.</p>
+
+        <p>Independent Educational Project.</p>
+
+        <a href="../index.html">Back to Home</a>
+
+        <p>
+
+            <a href="#site-header">
+                Back to Top
+            </a>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
